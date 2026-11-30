@@ -28,6 +28,7 @@ Recipes organized by meal type.
 
 ## Snacks
 
+- [Cheese Crisps](snacks/cheese-crisps.md)
 - [Chocolate PB2 Protein Bites](snacks/chocolate-pb2-protein-bites.md)
 - [Chocolate Peanut Butter Protein Balls](snacks/chocolate-peanut-butter-protein-balls.md)
 - [High Protein Frozen Yogurt Bark](snacks/high-protein-frozen-yogurt-bark.md)
