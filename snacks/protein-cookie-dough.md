@@ -14,14 +14,13 @@ Edible, no-bake cookie dough made with Greek yogurt, powdered peanut butter and 
 - 1 tsp vanilla extract (optional)
 - 2 tbsp vanilla protein powder
 - 3 to 4 tbsp oat flour or almond flour
-- Pinch of salt
 - 3 tbsp mix-ins of choice (chocolate chips, M&Ms, oats, etc.). Nutrition below assumes semi-sweet chocolate chips.
 
 ## Instructions
 
 1. In a small bowl, stir the PB2 and water into a smooth paste. Let it sit for 1 minute to thicken.
 2. Stir in the Greek yogurt, maple syrup and vanilla until smooth.
-3. Add the protein powder, 3 tbsp of the flour and the salt. Mix until a thick dough forms.
+3. Add the protein powder, and 3 tbsp of the flour. Mix until a thick dough forms.
 4. Adjust the texture: if the dough is too dry or crumbly, add more yogurt 1 tsp at a time. If it's too wet, add the remaining 1 tbsp of flour.
 5. Fold in your mix-ins.
 6. Eat right away, or chill for 10 minutes for a firmer, scoopable dough.
@@ -37,14 +36,14 @@ Per serving (½ of the recipe). These are approximate values based on USDA FoodD
 - Carbohydrates: 30 g
 - Fiber: 2.5 g
 - Sugars: 18 g
-- Sodium: 190 mg
+- Sodium: 120 mg
 - Cholesterol: 5 mg
 
 **Assumptions:**
 
-- Made with PB2 Original powdered peanut butter (¼ cup, about 24 g), nonfat plain Greek yogurt (¼ cup, 61 g), maple syrup (20 g), vanilla extract (4 g), whey protein powder (2 tbsp, about 14 g), oat flour (3 tbsp, about 20 g), semi-sweet chocolate chips (3 tbsp, about 32 g) and a pinch of salt (about ⅛ g of sodium).
+- Made with PB2 Original powdered peanut butter (¼ cup, about 24 g), nonfat plain Greek yogurt (¼ cup, 61 g), maple syrup (20 g), vanilla extract (4 g), whey protein powder (2 tbsp, about 14 g), oat flour (3 tbsp, about 20 g) and semi-sweet chocolate chips (3 tbsp, about 32 g).
 - The chocolate chips add about 75 calories, 5 g fat and 9 g sugar per serving. Without mix-ins, each serving is about 180 calories and 16 g protein.
-- PB2 accounts for about 60 calories and 90 mg sodium per serving. Powdered peanut butter brands and flavors vary, so check your label.
+- PB2 accounts for about 60 calories and 90 mg sodium per serving, and its salt seasons the dough, so no added salt is needed. Powdered peanut butter brands and flavors vary, so check your label.
 - Using 2 tbsp regular natural peanut butter instead of PB2 (and skipping the water) brings each serving to about 290 calories, 15 g protein and 14 g fat.
 - Using almond flour instead of oat flour adds about 15 calories and 3 g fat, and removes about 5 g carbohydrates per serving.
 - Using 2% or full-fat Greek yogurt adds 5 to 15 calories per serving. Protein powders vary by brand, so check your label.
