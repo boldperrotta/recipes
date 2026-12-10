@@ -14,7 +14,7 @@ Edible, no-bake cookie dough made with Greek yogurt, peanut butter and vanilla p
 - 2 tbsp vanilla protein powder
 - 3 to 4 tbsp oat flour or almond flour
 - Pinch of salt
-- 3 tbsp mix-ins of choice (chocolate chips, M&Ms, oats, etc.)
+- 3 tbsp mix-ins of choice (chocolate chips, M&Ms, oats, etc.). Nutrition below assumes semi-sweet chocolate chips.
 
 ## Instructions
 
@@ -28,20 +28,21 @@ Edible, no-bake cookie dough made with Greek yogurt, peanut butter and vanilla p
 
 Per serving (½ of the recipe). These are approximate values based on USDA FoodData Central entries for each ingredient.
 
-- Calories: 210
-- Protein: 14 g
-- Total fat: 9 g
-- Saturated fat: 2 g
-- Carbohydrates: 18 g
-- Fiber: 1.5 g
-- Sugars: 9 g
+- Calories: 290
+- Protein: 15 g
+- Total fat: 14 g
+- Saturated fat: 5 g
+- Carbohydrates: 28 g
+- Fiber: 2.5 g
+- Sugars: 18 g
 - Sodium: 100 mg
 - Cholesterol: 5 mg
 
 **Assumptions:**
 
-- Made with unsalted smooth peanut butter (32 g), nonfat plain Greek yogurt (¼ cup, 61 g), maple syrup (20 g), vanilla extract (4 g), whey protein powder (2 tbsp, about 14 g), oat flour (3 tbsp, about 20 g) and a pinch of salt (about ⅛ g of sodium).
-- Mix-ins are not included. 3 tbsp semi-sweet chocolate chips adds about 80 calories, 4.5 g fat and 9 g sugar per serving.
+- Made with unsalted smooth peanut butter (32 g), nonfat plain Greek yogurt (¼ cup, 61 g), maple syrup (20 g), vanilla extract (4 g), whey protein powder (2 tbsp, about 14 g), oat flour (3 tbsp, about 20 g), semi-sweet chocolate chips (3 tbsp, about 32 g) and a pinch of salt (about ⅛ g of sodium).
+- The chocolate chips add about 75 calories, 5 g fat and 9 g sugar per serving. Without mix-ins, each serving is about 210 calories and 14 g protein.
+- Peanut butter is the most calorie-dense ingredient. Heaping tablespoons can weigh 40–45 g and add about 30 calories per serving, so weigh it for the most accurate numbers.
 - Using almond flour instead of oat flour adds about 15 calories and 3 g fat, and removes about 5 g carbohydrates per serving.
 - Using 2% or full-fat Greek yogurt adds 5 to 15 calories per serving. Protein powders vary by brand, so check your label.
 
